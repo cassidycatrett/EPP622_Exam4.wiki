@@ -86,9 +86,20 @@ Once our job has finished running, we can use a `cat` command to get information
 ```
 cat <filename>.Log.final.out
 ```
-
 This will allow us to see different parameters on how well our reads were mapped and other information about our reads. 
 
+## Pulling information from output files
+Using a `grep` command, we can pull out information about all of our reads. 
+```
+grep 'Number of input reads' *Log.final.out
+grep 'Uniquely mapped reads %' *Log.final.out
+grep '% of reads mapped to multiple loci' *Log.final.out
+grep '% of reads mapped to too many loci' *Log.final.out
+grep '% of reads unmapped: too many mismatches' *Log.final.out
+grep '% of reads unmapped: too short' *Log.final.out
+grep '% of reads unmapped: other' *Log.final.out
+grep '% of chimeric reads' *Log.final.out
+```
 
-
+Results of these commands can be found in Step 2. 
 
