@@ -1,1 +1,1 @@
-Here are the results from mapping with STAR and SALMON for us to compare. 
+Here are the results from mapping with STAR and SALMON for us to compare. [STAR vs SALMON Results](https://docs.google.com/spreadsheets/d/1q453UTi1L98JjYu7AtduwWbiwydEqINZCHEYqFdQ0tQ/edit?usp=sharing)
