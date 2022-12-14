@@ -88,7 +88,21 @@ sbatch salmonmap.sh
 Once our job has finished running, we can use an `ls` command to see that this returned several new directories. Within each of these directories, there is a log directory we can navigate into to see information about how well our reads mapped and other information about our reads
 
 ## Pulling information from output files
+Using a grep command, we can pull out information about all of our reads.
+```
+for fq in *fastq
+do
+sample=$(basename $fq ".fastq")
+echo "COMPLETED ${sample}"
+grep 'Number of mappings discarded because of alignment score' ${sample}/logs/salmon_quant.log
+grep 'Number of fragments entirely discarded because of alignment score' ${sample}/logs/salmon_quant.log
+grep 'Number of fragments discarded because they are best-mapped to decoys' ${sample}/logs/salmon_quant.log
+grep 'Number of fragments discarded because they have only dovetail (discordant) mappings to valid targets' ${sample}/logs/salmon_quant.log
+grep 'Mapping rate' ${sample}/logs/salmon_quant.log
+done
+```
 
+Information from this command can be found in Step 2. 
 
 
 
