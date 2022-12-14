@@ -101,5 +101,13 @@ grep '% of reads unmapped: other' *Log.final.out
 grep '% of chimeric reads' *Log.final.out
 ```
 
+We can also look at information related to specific genes. 
+```
+grep 'Prupe.6G364900' *ReadsPerGene.out.tab
+grep 'Prupe.1G531100' *ReadsPerGene.out.tab
+grep 'Prupe.1G531400' *ReadsPerGene.out.tab
+grep 'Prupe.1G549600' *ReadsPerGene.out.tab
+```
+
 Results of these commands can be found in Step 2. 
 
