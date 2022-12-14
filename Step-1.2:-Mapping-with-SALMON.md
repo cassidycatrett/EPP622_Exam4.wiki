@@ -87,4 +87,8 @@ sbatch salmonmap.sh
 
 Once our job has finished running, we can use an `ls` command to see that this returned several new directories. Within each of these directories, there is a log directory we can navigate into to see information about how well our reads mapped and other information about our reads
 
+## Pulling information from output files
+
+
+
 
