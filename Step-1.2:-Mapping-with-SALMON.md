@@ -102,7 +102,24 @@ grep 'Mapping rate' ${sample}/logs/salmon_quant.log
 done
 ```
 
-Information from this command can be found in Step 2. 
+Again, we can also pull information related to specific genes.
+
+```
+for fq in *fastq
+do
+sample=$(basename $fq ".fastq")
+echo "COMPLETED ${sample}"
+grep 'Prupe.6G364900.1' ${sample}/quant.sf
+grep 'Prupe.1G531100.1' ${sample}/quant.sf
+grep 'Prupe.1G531100.2' ${sample}/quant.sf
+grep 'Prupe.1G531400.1' ${sample}/quant.sf
+grep 'Prupe.1G549600.1' ${sample}/quant.sf
+grep 'Prupe.1G549600.2' ${sample}/quant.sf
+grep 'Prupe.1G549600.3' ${sample}/quant.sf
+done
+```
+
+Information from these commands can be found in Step 2. 
 
 
 
